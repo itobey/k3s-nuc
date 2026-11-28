@@ -61,7 +61,8 @@ grafana:
       providers:
         - name: private-dashboards
           orgId: 1
-          folder: Private
+          folder: Telemetrie
+          folderUid: t1Bh9fgOz
           type: file
           disableDeletion: true
           allowUiUpdates: false
