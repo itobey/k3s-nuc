@@ -54,3 +54,25 @@ grafana:
 
   testFramework:
     enabled: false
+
+  dashboardProviders:
+    dashboardproviders.yaml:
+      apiVersion: 1
+      providers:
+        - name: private-dashboards
+          orgId: 1
+          folder: Private
+          type: file
+          disableDeletion: true
+          allowUiUpdates: false
+          updateIntervalSeconds: 30
+          options:
+            path: /var/lib/grafana/dashboards/private
+
+  # Dashboard definitions are versioned in the private application repository.
+  extraSecretMounts:
+    - name: private-dashboards
+      secretName: grafana-private-dashboards
+      mountPath: /var/lib/grafana/dashboards/private
+      readOnly: true
+      optional: true
