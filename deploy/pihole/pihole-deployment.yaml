@@ -18,12 +18,20 @@ spec:
         app: pihole
     spec:
       containers:
-      - image: pihole/pihole:2023.01
+      - image: pihole/pihole:2026.11.0
         imagePullPolicy: IfNotPresent
         name: pihole
         env:
         - name: TZ
           value: Europe/Berlin
+        - name: FTLCONF_dns_listeningMode
+          value: "ALL"
+        - name: FTLCONF_dns_upstreams
+          value: "8.8.8.8;8.8.4.4"
+        - name: FTLCONF_misc_etc_dnsmasq_d
+          value: "false"
+        - name: FTLCONF_webserver_port
+          value: "80"
         ports:
         - containerPort: 80
           name: pihole-admin
@@ -33,6 +41,8 @@ spec:
         - name: pihole-persistent-storage
           mountPath: /etc/pihole/
           subPath: etc
+        # Keep legacy files available for the initial v5-to-v6 migration.
+        # Loading custom dnsmasq rules is disabled above.
         - name: pihole-persistent-storage
           mountPath: /etc/dnsmasq.d/
           subPath: dnsmasq
