@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - image: docker.io/searxng/searxng:latest
-        imagePullPolicy: IfNotPresent
+        imagePullPolicy: Always
         name: searxng
         ports:
         - containerPort: 8080

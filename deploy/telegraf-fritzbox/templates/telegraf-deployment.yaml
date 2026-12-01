@@ -23,7 +23,7 @@ spec:
         name: telegraf
         env:
         - name: INFLUXDB_URL
-          value: http://influxdb.influxdb:8086
+          value: http://influxdb2.influxdb2:8086
         volumeMounts:
         - name: config-volume
           mountPath: /etc/telegraf/telegraf.conf
