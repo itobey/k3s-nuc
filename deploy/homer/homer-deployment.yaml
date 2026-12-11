@@ -20,7 +20,7 @@ spec:
         tier: frontend
     spec:
       containers:
-      - image: b4bz/homer:v26.11.4
+      - image: b4bz/homer:v26.12.1
         imagePullPolicy: IfNotPresent
         name: homer
         ports:
