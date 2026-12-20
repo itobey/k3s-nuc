@@ -37,6 +37,8 @@ spec:
           containerPort: 9119
         - name: webapp
           containerPort: 9120
+        - name: api
+          containerPort: 8642
         env:
         - name: HERMES_DASHBOARD_BASIC_AUTH_USERNAME
           valueFrom:
@@ -71,12 +73,12 @@ spec:
           value: "9119"
         - name: HERMES_DASHBOARD_PUBLIC_URL
           value: https://hermes-frontier.nuc.one
-        # Loopback only: used by exec probes, never published as a Service.
+        # Exposed through the API Service port and HTTPS Ingress.
         # The official bootstrap generates and persists its API key in .env.
         - name: API_SERVER_ENABLED
           value: "true"
         - name: API_SERVER_HOST
-          value: 127.0.0.1
+          value: 0.0.0.0
         - name: API_SERVER_PORT
           value: "8642"
         securityContext:

@@ -14,3 +14,6 @@ spec:
   - name: webapp
     port: 9120
     targetPort: webapp
+  - name: api
+    port: 8642
+    targetPort: api
