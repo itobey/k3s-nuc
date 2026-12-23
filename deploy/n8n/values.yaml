@@ -11,6 +11,9 @@ n8n:
   ingress:
     enabled: false
 
+  taskRunners:
+    taskTimeout: 120
+
   main:
     persistence:
       enabled: true
