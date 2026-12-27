@@ -14,6 +14,9 @@ spec:
     type: Recreate
   template:
     metadata:
+      annotations:
+        # Bump when settings.yml changes because subPath mounts require a new pod.
+        searxng.nuc.one/config-revision: "1"
       labels:
         app: searxng
     spec:

@@ -19,3 +19,9 @@ data:
       safe_search: 0
       autocomplete: ""
       default_lang: ""
+    engines:
+      # Keep both Google web engines opt-in for clients such as Hermes.
+      - name: google
+        disabled: true
+      - name: google cse
+        disabled: true
