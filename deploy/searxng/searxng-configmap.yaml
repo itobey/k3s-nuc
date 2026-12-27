@@ -20,6 +20,10 @@ data:
       autocomplete: ""
       default_lang: ""
     engines:
+      - name: duckduckgo
+        disabled: false
+      - name: bing
+        disabled: false
       # Keep both Google web engines opt-in for clients such as Hermes.
       - name: google
         disabled: true

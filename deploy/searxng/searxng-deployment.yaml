@@ -16,7 +16,7 @@ spec:
     metadata:
       annotations:
         # Bump when settings.yml changes because subPath mounts require a new pod.
-        searxng.nuc.one/config-revision: "1"
+        searxng.nuc.one/config-revision: "2"
       labels:
         app: searxng
     spec:
