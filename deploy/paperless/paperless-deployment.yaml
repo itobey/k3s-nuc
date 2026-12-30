@@ -32,7 +32,7 @@ spec:
         - name: PAPERLESS_PORT
           value: '8000'
         - name: PAPERLESS_URL
-          value: https://paperless.nuc.one
+          value: https://paperless.nuc1.de
         - name: PAPERLESS_SECRET_KEY
           valueFrom:
             secretKeyRef:

@@ -15,7 +15,7 @@ headlamp:
     annotations:
       traefik.ingress.kubernetes.io/router.middlewares: default-collection@kubernetescrd
     hosts:
-      - host: headlamp.nuc.one
+      - host: headlamp.nuc1.de
         paths:
           - path: /
             type: ImplementationSpecific

@@ -27,7 +27,7 @@ spec:
         - name: PGID
           value: '1000'
         - name: SITE_ROOT
-          value: https://healthchecks.nuc.one
+          value: https://healthchecks.nuc1.de
         - name: SITE_NAME
           value: healthchecks
         - name: SUPERUSER_EMAIL

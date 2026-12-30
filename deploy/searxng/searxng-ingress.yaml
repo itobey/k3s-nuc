@@ -7,7 +7,7 @@ metadata:
   namespace: searxng
 spec:
   rules:
-  - host: searxng.nuc.one
+  - host: searxng.nuc1.de
     http:
       paths:
       - backend:

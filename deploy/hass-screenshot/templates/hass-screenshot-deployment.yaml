@@ -21,7 +21,7 @@ spec:
       hostAliases:
       - ip: "192.168.0.34"
         hostnames:
-        - "grafana.nuc.one"
+        - "grafana.nuc1.de"
       containers:
       - image: sibbl/hass-lovelace-kindle-screensaver:1.2.0
         imagePullPolicy: IfNotPresent

@@ -7,7 +7,7 @@ metadata:
   namespace: pihole
 spec:
   rules:
-  - host: pihole.nuc.one
+  - host: pihole.nuc1.de
     http:
       paths:
       - backend:

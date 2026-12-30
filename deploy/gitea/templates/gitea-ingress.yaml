@@ -7,7 +7,7 @@ metadata:
     app.kubernetes.io/instance: gitea
 spec:
   rules:
-    - host: gitea.nuc.one
+    - host: gitea.nuc1.de
       http:
         paths:
           - path: /

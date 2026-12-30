@@ -7,7 +7,7 @@ metadata:
   namespace: zwave
 spec:
   rules:
-  - host: zwave.nuc.one
+  - host: zwave.nuc1.de
     http:
       paths:
       - backend:

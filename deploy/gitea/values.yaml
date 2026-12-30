@@ -38,10 +38,10 @@ gitea:
       database:
         DB_TYPE: postgres
       server:
-        ROOT_URL: http://gitea.nuc.one/
-        DOMAIN: gitea.nuc.one
+        ROOT_URL: http://gitea.nuc1.de/
+        DOMAIN: gitea.nuc1.de
         PROTOCOL: http
-        SSH_DOMAIN: gitea.nuc.one
+        SSH_DOMAIN: gitea.nuc1.de
       session:
         PROVIDER: db
       cache:

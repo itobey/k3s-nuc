@@ -60,7 +60,7 @@ spec:
         - name: HERMES_DASHBOARD_PORT
           value: "9119"
         - name: HERMES_DASHBOARD_PUBLIC_URL
-          value: https://hermes-agent.nuc.one
+          value: https://hermes-agent.nuc1.de
         # Exposed through the API Service port and HTTPS Ingress.
         # The official bootstrap generates and persists its API key in .env.
         - name: API_SERVER_ENABLED

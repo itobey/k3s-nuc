@@ -9,7 +9,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-  - host: hermes-agent.nuc.one
+  - host: hermes-agent.nuc1.de
     http:
       paths:
       - path: /
@@ -19,7 +19,7 @@ spec:
             name: hermes-dashboard
             port:
               name: dashboard
-  - host: hermes.nuc.one
+  - host: hermes.nuc1.de
     http:
       paths:
       - path: /
@@ -29,7 +29,7 @@ spec:
             name: hermes-dashboard
             port:
               name: webapp
-  - host: hermes-api.nuc.one
+  - host: hermes-api.nuc1.de
     http:
       paths:
       - path: /

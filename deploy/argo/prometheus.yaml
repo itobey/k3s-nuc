@@ -40,7 +40,7 @@ spec:
             enabled: true
             ingressClassName: traefik
             hosts:
-              - grafana-prometheus.nuc.one
+              - grafana-prometheus.nuc1.de
             annotations:
               traefik.ingress.kubernetes.io/router.middlewares: default-redirect-https@kubernetescrd
 
@@ -106,13 +106,13 @@ spec:
             enabled: true
             ingressClassName: traefik
             hosts:
-              - prometheus.nuc.one
+              - prometheus.nuc1.de
             annotations:
               traefik.ingress.kubernetes.io/router.middlewares: default-redirect-https@kubernetescrd
 
           # Configurations
           prometheusSpec:
-            externalUrl: http://prometheus.nuc.one
+            externalUrl: http://prometheus.nuc1.de
             retention: "30d" # keep metrics for 30 days
 
             # additional config for my Kasa power plugs
@@ -205,13 +205,13 @@ spec:
             enabled: true
             ingressClassName: traefik
             hosts:
-              - alertmanager.nuc.one
+              - alertmanager.nuc1.de
             annotations:
               traefik.ingress.kubernetes.io/router.middlewares: default-redirect-https@kubernetescrd
 
           # Configurations
           alertmanagerSpec:
-            externalUrl: http://alertmanager.nuc.one
+            externalUrl: http://alertmanager.nuc1.de
             retention: "720h" # 30 days
 
             storage:

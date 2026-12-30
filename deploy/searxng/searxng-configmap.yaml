@@ -10,7 +10,7 @@ data:
       # Generate a strong secret key, e.g.: openssl rand -hex 32
       secret_key: "ce7d1ca72a177d16ae52501b8ae7cd932b4a44a24fef095d7e0ffee25e80b254"
       limiter: false
-      base_url: "https://searxng.nuc.one/"
+      base_url: "https://searxng.nuc1.de/"
       bind_address: "0.0.0.0:8080"
     search:
       formats:

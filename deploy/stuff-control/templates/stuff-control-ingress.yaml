@@ -7,7 +7,7 @@ metadata:
   namespace: stuff-control
 spec:
   rules:
-  - host: stuff-control.nuc.one
+  - host: stuff-control.nuc1.de
     http:
       paths:
       - backend:

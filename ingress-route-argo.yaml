@@ -8,13 +8,13 @@ spec:
     - websecure
   routes:
     - kind: Rule
-      match: Host(`argo.nuc.one`)
+      match: Host(`argo.nuc1.de`)
       priority: 10
       services:
         - name: argocd-server
           port: 80
     - kind: Rule
-      match: Host(`argocd.nuc.one`) && Header(`Content-Type`, `application/grpc`)
+      match: Host(`argocd.nuc1.de`) && Header(`Content-Type`, `application/grpc`)
       priority: 11
       services:
         - name: argocd-server

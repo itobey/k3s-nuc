@@ -29,5 +29,7 @@ n8n:
         mountPath: /data/n8n-input
     
     extraEnvVars:
+      N8N_EDITOR_BASE_URL: https://n8n.nuc1.de/
+      N8N_WEBHOOK_URL: https://n8n.nuc1.de/
       N8N_RESTRICT_FILE_ACCESS_TO: /data/n8n-input
       NODES_EXCLUDE: []

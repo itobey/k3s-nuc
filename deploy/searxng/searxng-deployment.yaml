@@ -16,7 +16,7 @@ spec:
     metadata:
       annotations:
         # Bump when settings.yml changes because subPath mounts require a new pod.
-        searxng.nuc.one/config-revision: "2"
+        searxng.nuc1.de/config-revision: "2"
       labels:
         app: searxng
     spec:
@@ -29,7 +29,7 @@ spec:
           name: http
         env:
         - name: SEARXNG_BASE_URL
-          value: "https://searxng.nuc.one/"
+          value: "https://searxng.nuc1.de/"
         volumeMounts:
         - name: searxng-config
           mountPath: /etc/searxng/settings.yml

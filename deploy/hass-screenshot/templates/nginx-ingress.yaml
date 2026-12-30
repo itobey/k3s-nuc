@@ -5,7 +5,7 @@ metadata:
   namespace: hass-screenshot
 spec:
   rules:
-  - host: hass-screenshot-nginx.nuc.one
+  - host: hass-screenshot-nginx.nuc1.de
     http:
       paths:
       - backend:

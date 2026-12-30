@@ -38,12 +38,15 @@ grafana:
     path: /
     pathType: ImplementationSpecific
     hosts:
-      - grafana.nuc.one
+      - grafana.nuc1.de
 
   env:
     TZ: Europe/Berlin
     # keep using the grafana.ini that already lives on the volume
     GF_PATHS_CONFIG: /var/lib/grafana/grafana.ini
+    # Override public URLs from the existing configuration on the volume.
+    GF_SERVER_DOMAIN: grafana.nuc1.de
+    GF_SERVER_ROOT_URL: https://grafana.nuc1.de/
     GF_AUTH_ANONYMOUS_ENABLED: "true"
     # do not let the chart re-seed/overwrite the admin user in the existing DB
     GF_SECURITY_DISABLE_INITIAL_ADMIN_CREATION: "true"

@@ -16,7 +16,7 @@ playlist-mirror:
     annotations:
       traefik.ingress.kubernetes.io/router.middlewares: default-collection@kubernetescrd
     hosts:
-      - host: playlist-mirror.nuc.one
+      - host: playlist-mirror.nuc1.de
         paths:
           - path: /
             pathType: ImplementationSpecific
@@ -26,7 +26,7 @@ playlist-mirror:
     existingClaim: "playlist-mirror-pvc"
 
   config:
-    publicBaseUrl: "https://playlist-mirror.nuc.one"
+    publicBaseUrl: "https://playlist-mirror.nuc1.de"
 
   probes:
     liveness:

@@ -14,7 +14,7 @@ fddb-exporter:
     annotations:
       traefik.ingress.kubernetes.io/router.middlewares: default-collection@kubernetescrd
     hosts:
-      - host: fddb-exporter.nuc.one
+      - host: fddb-exporter.nuc1.de
         paths:
           - path: /
             pathType: ImplementationSpecific

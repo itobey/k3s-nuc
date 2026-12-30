@@ -14,7 +14,7 @@ influxdb:
     existingSecret: influxdb2-auth-secret
   ingress:
     enabled: true
-    hostname: influxdb2.nuc.one
+    hostname: influxdb2.nuc1.de
     annotations:
     - traefik.ingress.kubernetes.io/router.middlewares: default-collection@kubernetescrd
   influxdb:
